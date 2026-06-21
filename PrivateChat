@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Private Chat - Login</title>
+    <style>
+        body{
+            font-family:Arial;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            background:#1a1a1a;
+            color:white;
+        }
+        .box{
+            background:#2a2a2a;
+            padding:30px;
+            border-radius:10px;
+            width:300px;
+        }
+        input,button{
+            width:100%;
+            padding:10px;
+            margin-top:10px;
+        }
+        button{
+            cursor:pointer;
+        }
+        a{
+            color:#4da6ff;
+        }
+    </style>
+</head>
+<body>
+<div class="box">
+    <h2>Private Chat</h2>
+
+    <input type="text" placeholder="Username" id="username">
+    <input type="password" placeholder="Password" id="password">
+
+    <button onclick="login()">Login</button>
+
+    <p>
+        No account?
+        <a href="register.html">Create Account</a>
+    </p>
+</div>
+
+<script>
+function login(){
+    // backend api call here
+}
+</script>
+</body>
+</html>
